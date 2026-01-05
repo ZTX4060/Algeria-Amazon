@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=BBH+Bartle&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Algeria Amazon</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1 class="nav-text"><span style="color: coral;">WebWeave </span> <span style="color: white;">Algeria-Amazon</span></h1>
+            </div>
+            
+            <div class="nav-location">
+                <span class="location-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div class="location-text">
+                    <span class="deliver-to" data-i18n="deliver_to">Deliver to</span>
+                    <span class="location-country" data-i18n="country">Algeria</span>
+                </div>
+            </div>
+
+            <div class="nav-search">
+                <input type="text" class="search-input" placeholder="Search WebWeave" data-i18n-placeholder="search_placeholder">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <div class="nav-tools">
+                <div class="nav-lang">
+                    <select name="language" id="lang-select">
+                        <option value="ENG">ENG</option>
+                        <option value="AR">AR</option>
+                        <option value="FR">FR</option>
+                    </select>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="Products.html" data-i18n="nav_products">Products</a></li>
+                    <li><a href="Cart.html" data-i18n="nav_cart">Cart</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="main-content">
+        <div class="hero-grid">
+            <!-- Box 1: Gaming -->
+            <div class="card">
+                <h2 data-i18n="cat_gaming">Gaming</h2>
+                <div class="card-image gaming-img">
+                    <i class="fa-solid fa-gamepad"></i>
+                </div>
+                <a href="#gaming" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 2: For Family -->
+            <div class="card">
+                <h2 data-i18n="cat_family">For Family</h2>
+                <div class="card-image family-img">
+                    <i class="fa-solid fa-people-roof"></i>
+                </div>
+                <a href="#family" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 3: Electronics -->
+            <div class="card">
+                <h2 data-i18n="cat_electronics">Electronics</h2>
+                <div class="card-image electronics-img">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+                <a href="#electronics" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 4: Home & Kitchen -->
+            <div class="card">
+                <h2 data-i18n="cat_home">Home & Kitchen</h2>
+                <div class="card-image home-img">
+                    <i class="fa-solid fa-kitchen-set"></i>
+                </div>
+                <a href="#home" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 5: Computers -->
+            <div class="card">
+                <h2 data-i18n="cat_computers">Computers</h2>
+                <div class="card-image computers-img">
+                    <i class="fa-solid fa-computer"></i>
+                </div>
+                <a href="#computers" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 6: Beauty Picks -->
+            <div class="card">
+                <h2 data-i18n="cat_beauty">Beauty Picks</h2>
+                <div class="card-image beauty-img">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <a href="#beauty" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 7: Health & Care -->
+            <div class="card">
+                <h2 data-i18n="cat_health">Health & Care</h2>
+                <div class="card-image health-img">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <a href="#health" data-i18n="see_more">See more</a>
+            </div>
+
+            <!-- Box 8: Toys & Games -->
+            <div class="card">
+                <h2 data-i18n="cat_toys">Toys & Games</h2>
+                <div class="card-image toys-img">
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                </div>
+                <a href="#toys" data-i18n="see_more">See more</a>
+            </div>
+        </div>
+    </main>
+    <section id="gaming" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="header_gaming">Best Sellers in Gaming</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-headset"></i></div>
+                    <p>Gaming Headset</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-keyboard"></i></div>
+                    <p>Mechanical Keyboard</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-computer-mouse"></i></div>
+                    <p>Gaming Mouse</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-gamepad"></i></div>
+                    <p>Controller</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-vr-cardboard"></i></div>
+                    <p>VR Headset</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-laptop"></i></div>
+                    <p>Gaming Laptop</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-microchip"></i></div>
+                    <p>Processor (CPU)</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-desktop"></i></div>
+                    <p>Gaming Monitor</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-chair"></i></div>
+                    <p>Gaming Chair</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-microphone"></i></div>
+                    <p>Microphone</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-video"></i></div>
+                    <p>Webcam</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-memory"></i></div>
+                    <p>RAM Memory</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-hard-drive"></i></div>
+                    <p>SSD Storage</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="see-more-container">
+        <button id="see-more-btn" data-i18n="see_more_btn">See More</button>
+    </div>
+
+    <div id="hidden-sections" style="display: none;">
+    <!-- For Family Section -->
+    <section id="family" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="cat_family">For Family</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-chess-board"></i></div>
+                    <p>Board Games</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-campground"></i></div>
+                    <p>Camping Gear</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-basket-shopping"></i></div>
+                    <p>Picnic Sets</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-house-signal"></i></div>
+                    <p>Smart Home</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-paw"></i></div>
+                    <p>Pet Supplies</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-baby-carriage"></i></div>
+                    <p>Baby Essentials</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Electronics Section -->
+    <section id="electronics" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="cat_electronics">Electronics</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <p>Smartphones</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-tablet-screen-button"></i></div>
+                    <p>Tablets</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-camera"></i></div>
+                    <p>Cameras</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-headphones"></i></div>
+                    <p>Headphones</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-tv"></i></div>
+                    <p>Televisions</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-clock"></i></div>
+                    <p>Smart Watches</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home & Kitchen Section -->
+    <section id="home" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="cat_home">Home & Kitchen</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-mug-hot"></i></div>
+                    <p>Coffee Makers</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-blender"></i></div>
+                    <p>Blenders</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-couch"></i></div>
+                    <p>Furniture</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-bed"></i></div>
+                    <p>Bedding</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-kitchen-set"></i></div>
+                    <p>Cookware</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-lightbulb"></i></div>
+                    <p>Lighting</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Computers Section -->
+    <section id="computers" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="header_computers">Computers & Accessories</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-laptop"></i></div>
+                    <p>Laptops</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-desktop"></i></div>
+                    <p>Desktops</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-print"></i></div>
+                    <p>Printers</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-wifi"></i></div>
+                    <p>Networking</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-hard-drive"></i></div>
+                    <p>Storage</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beauty Picks Section -->
+    <section id="beauty" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="cat_beauty">Beauty Picks</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <p>Makeup</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+                    <p>Skincare</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-bottle-droplet"></i></div>
+                    <p>Fragrances</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-scissors"></i></div>
+                    <p>Hair Care</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-hand-sparkles"></i></div>
+                    <p>Nail Care</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health & Care Section -->
+    <section id="health" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="header_health">Health & Personal Care</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-pills"></i></div>
+                    <p>Vitamins</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-kit-medical"></i></div>
+                    <p>First Aid</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <p>Wellness</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-pump-soap"></i></div>
+                    <p>Personal Care</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-weight-scale"></i></div>
+                    <p>Medical Supplies</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toys & Games Section -->
+    <section id="toys" class="product-section">
+        <div class="section-container">
+            <h3 data-i18n="cat_toys">Toys & Games</h3>
+            <div class="product-list">
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-robot"></i></div>
+                    <p>Action Figures</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-puzzle-piece"></i></div>
+                    <p>Puzzles</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-cubes"></i></div>
+                    <p>Building Sets</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-car-side"></i></div>
+                    <p>Toy Vehicles</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><i class="fa-solid fa-child-dress"></i></div>
+                    <p>Dolls</p>
+                    <button class="add-to-cart-btn" data-i18n="add_to_cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <p data-i18n="footer_rights">&copy; 2025 WebWeave. All rights reserved.</p>
+            <p data-i18n="footer_design">Designed by Zakaria</p>
+            <a href="contacte.html" data-i18n="footer_contact">Contact Us</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

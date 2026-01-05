@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=BBH+Bartle&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact Us - Algeria Amazon</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1 class="nav-text"><span style="color: coral;">WebWeave </span> <span style="color: white;">Algeria-Amazon</span></h1>
+            </div>
+            
+            <div class="nav-location">
+                <span class="location-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div class="location-text">
+                    <span class="deliver-to" data-i18n="deliver_to">Deliver to</span>
+                    <span class="location-country" data-i18n="country">Algeria</span>
+                </div>
+            </div>
+
+            <div class="nav-search">
+                <input type="text" class="search-input" placeholder="Search WebWeave" data-i18n-placeholder="search_placeholder">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <div class="nav-tools">
+                <div class="nav-lang">
+                    <select name="language" id="lang-select">
+                        <option value="ENG">ENG</option>
+                        <option value="AR">AR</option>
+                        <option value="FR">FR</option>
+                    </select>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="Products.html" data-i18n="nav_products">Products</a></li>
+                    <li><a href="Cart.html" data-i18n="nav_cart">Cart</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="main-content">
+        <div class="contact-container">
+            <h2 data-i18n="contact_title">Contact Us</h2>
+            <form action="#">
+                <div class="form-group">
+                    <label for="name" data-i18n="contact_name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" data-i18n-placeholder="contact_name_ph" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" data-i18n="contact_email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" data-i18n-placeholder="contact_email_ph" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject" data-i18n="contact_subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Subject" data-i18n-placeholder="contact_subject_ph" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" data-i18n="contact_message">Message</label>
+                    <textarea id="message" name="message" placeholder="Your Message" data-i18n-placeholder="contact_message_ph" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" data-i18n="contact_send">Send Message</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p data-i18n="footer_rights">&copy; 2025 WebWeave. All rights reserved.</p>
+            <p data-i18n="footer_design">Designed by Zakaria</p>
+            <a href="contacte.html" data-i18n="footer_contact">Contact Us</a>
+        </div>
+    </footer>
+</body>
+</html>
